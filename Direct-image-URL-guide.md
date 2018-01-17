@@ -8,7 +8,7 @@ If you have your character images saved on your computer, you can use one of the
 ---
 
 <a name="discord"><h2>Upload to Discord</h2></a>
-This is the simplest way to upload images and get a direct URL, but it only works if the images are 8 MB or smaller (unless you have Discord Nitro).
+This is the safest way to upload images and get a direct URL, but it only works if the images are 8 MB or smaller (unless you have Discord Nitro).
 ### Step 1
 Right click the bot in the online members list and click `Message`. This will open a direct message channel with the bot.
 
